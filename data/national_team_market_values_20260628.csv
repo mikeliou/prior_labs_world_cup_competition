@@ -1,0 +1,249 @@
+rank,country,confederation,market_value_raw,market_value_eur
+1,France,UEFA,€1.52bn,1520000000
+2,England,UEFA,€1.36bn,1360000000
+3,Spain,UEFA,€1.22bn,1220000000
+4,Portugal,UEFA,€1.01bn,1010000000
+5,Germany,UEFA,€947.00m,947000000
+6,Brazil,South American Football Confederation,€928.20m,928200000
+7,Argentina,South American Football Confederation,€807.50m,807500000
+8,Netherlands,UEFA,€754.20m,754200000
+9,Norway,UEFA,€589.90m,589900000
+10,Belgium,UEFA,€547.50m,547500000
+11,Ivory Coast,CAF,€522.10m,522100000
+12,Senegal,CAF,€478.10m,478100000
+13,Turkiye,UEFA,€473.70m,473700000
+14,Morocco,CAF,€447.70m,447700000
+15,Sweden,UEFA,€406.08m,406080000
+16,Croatia,UEFA,€387.30m,387300000
+17,United States,CONCACAF,€385.65m,385650000
+18,Ecuador,South American Football Confederation,€368.70m,368700000
+19,Denmark,UEFA,€365.00m,365000000
+20,Uruguay,South American Football Confederation,€359.30m,359300000
+21,Switzerland,UEFA,€332.50m,332500000
+22,Italy,UEFA,€319.00m,319000000
+23,Colombia,South American Football Confederation,€302.35m,302350000
+24,Greece,UEFA,€275.60m,275600000
+25,Japan,AFC,€270.85m,270850000
+26,Georgia,UEFA,€261.60m,261600000
+27,Algeria,CAF,€256.90m,256900000
+28,Ukraine,UEFA,€247.00m,247000000
+29,Austria,UEFA,€245.20m,245200000
+30,Russia,UEFA,€242.70m,242700000
+31,Ghana,CAF,€234.35m,234350000
+32,Poland,UEFA,€232.10m,232100000
+33,Serbia,UEFA,€209.50m,209500000
+34,Hungary,UEFA,€209.20m,209200000
+35,Cameroon,CAF,€198.70m,198700000
+36,Canada,CONCACAF,€198.65m,198650000
+37,Mexico,CONCACAF,€191.85m,191850000
+38,Czechia,UEFA,€188.18m,188180000
+39,Wales,UEFA,€180.65m,180650000
+40,Nigeria,CAF,€172.30m,172300000
+41,Scotland,UEFA,€170.25m,170250000
+42,Paraguay,South American Football Confederation,€153.65m,153650000
+43,Kosovo,UEFA,€147.80m,147800000
+44,Republic of Ireland,UEFA,€147.65m,147650000
+45,Bosnia-Herzegovina,UEFA,€146.40m,146400000
+46,Democratic Republic of the Congo,CAF,€143.90m,143900000
+47,South Korea,AFC,€139.05m,139050000
+48,Mali,CAF,€116.55m,116550000
+49,Egypt,CAF,€116.48m,116480000
+50,Burkina Faso,CAF,€110.60m,110600000
+51,Slovenia,UEFA,€100.50m,100500000
+52,Iceland,UEFA,€89.10m,89100000
+53,Albania,UEFA,€88.80m,88800000
+54,Uzbekistan,AFC,€85.13m,85130000
+55,Northern Ireland,UEFA,€79.90m,79900000
+56,The Gambia,CAF,€78.73m,78730000
+57,Venezuela,South American Football Confederation,€77.95m,77950000
+58,Australia,AFC,€77.45m,77450000
+59,Tunisia,CAF,€69.95m,69950000
+60,Montenegro,UEFA,€69.43m,69430000
+61,Israel,UEFA,€68.10m,68100000
+62,Chile,South American Football Confederation,€66.80m,66800000
+63,Slovakia,UEFA,€59.85m,59850000
+64,Romania,UEFA,€56.95m,56950000
+65,Haiti,CONCACAF,€55.90m,55900000
+66,Cape Verde,CAF,€54.50m,54500000
+67,South Africa,CAF,€49.25m,49250000
+68,Angola,CAF,€46.53m,46530000
+69,Armenia,UEFA,€42.23m,42230000
+70,Finland,UEFA,€42.10m,42100000
+71,Saudi Arabia,AFC,€40.68m,40680000
+72,Guinea-Bissau,CAF,€39.05m,39050000
+73,Suriname,CONCACAF,€35.93m,35930000
+74,Gabon,CAF,€35.53m,35530000
+75,Panama,CONCACAF,€34.55m,34550000
+76,North Macedonia,UEFA,€34.45m,34450000
+77,New Zealand,OFC,€34.30m,34300000
+78,Iran,AFC,€32.05m,32050000
+79,Peru,South American Football Confederation,€30.63m,30630000
+80,Bulgaria,UEFA,€30.15m,30150000
+81,United Arab Emirates,AFC,€29.05m,29050000
+82,Costa Rica,CONCACAF,€28.20m,28200000
+83,Togo,CAF,€27.65m,27650000
+84,Curaçao,CONCACAF,€25.78m,25780000
+85,Zimbabwe,CAF,€25.33m,25330000
+86,Mauritania,CAF,€25.30m,25300000
+87,Azerbaijan,UEFA,€21.68m,21680000
+88,Honduras,CONCACAF,€21.43m,21430000
+89,Iraq,AFC,€21.20m,21200000
+90,Jordan,AFC,€20.30m,20300000
+91,Comoros,CAF,€20.00m,20000000
+92,Qatar,AFC,€19.93m,19930000
+93,Cyprus,UEFA,€19.90m,19900000
+94,Guinea,CAF,€19.55m,19550000
+95,Kazakhstan,UEFA,€19.55m,19550000
+96,Indonesia,AFC,€19.55m,19550000
+97,Benin,CAF,€18.20m,18200000
+98,Bolivia,South American Football Confederation,€17.85m,17850000
+99,Lithuania,UEFA,€16.35m,16350000
+100,Belarus,UEFA,€15.38m,15380000
+101,Luxembourg,UEFA,€14.98m,14980000
+102,Malta,UEFA,€14.98m,14980000
+103,China,AFC,€14.33m,14330000
+104,Liberia,CAF,€14.33m,14330000
+105,Zambia,CAF,€14.13m,14130000
+106,Estonia,UEFA,€13.90m,13900000
+107,Guadeloupe,CONCACAF,€13.67m,13670000
+108,Sierra Leone,CAF,€13.40m,13400000
+109,Dominican Republic,CONCACAF,€12.83m,12830000
+110,Burundi,CAF,€10.93m,10930000
+111,Niger,CAF,€10.70m,10700000
+112,Libya,CAF,€10.43m,10430000
+113,Palestine,AFC,€10.33m,10330000
+114,Moldova,UEFA,€9.70m,9700000
+115,Latvia,UEFA,€9.38m,9380000
+116,Tanzania,CAF,€9.13m,9130000
+117,Jamaica,CONCACAF,€9.05m,9050000
+118,Uganda,CAF,€8.75m,8750000
+119,Chad,CAF,€8.55m,8550000
+120,Central African Republic,CAF,€8.43m,8430000
+121,Oman,AFC,€8.33m,8330000
+122,Tajikistan,AFC,€8.25m,8250000
+123,Guatemala,CONCACAF,€7.78m,7780000
+124,Syria,AFC,€7.73m,7730000
+125,Malaysia,AFC,€7.60m,7600000
+126,Vietnam,AFC,€7.40m,7400000
+127,Bangladesh,AFC,€7.25m,7250000
+128,Kyrgyzstan,AFC,€7.18m,7180000
+129,Rwanda,CAF,€7.10m,7100000
+130,North Korea,AFC,€6.85m,6850000
+131,Madagascar,CAF,€6.80m,6800000
+132,Thailand,AFC,€6.55m,6550000
+133,Bahrain,AFC,€6.15m,6150000
+134,Lebanon,AFC,€5.55m,5550000
+135,New Caledonia,OFC,€5.20m,5200000
+136,Faroe Islands,UEFA,€5.13m,5130000
+137,El Salvador,CONCACAF,€4.76m,4760000
+138,Singapore,AFC,€4.58m,4580000
+139,Eritrea,CAF,€4.38m,4380000
+140,Kenya,CAF,€4.35m,4350000
+141,Kuwait,AFC,€4.23m,4230000
+142,Equatorial Guinea,CAF,€4.20m,4200000
+143,India,AFC,€4.00m,4000000
+144,Andorra,UEFA,€3.91m,3910000
+145,Nicaragua,CONCACAF,€3.83m,3830000
+146,Martinique,CONCACAF,€3.73m,3730000
+147,Pakistan,AFC,€3.44m,3440000
+148,Hong Kong,AFC,€3.38m,3380000
+149,Philippines,AFC,€3.33m,3330000
+150,Sudan,CAF,€3.25m,3250000
+151,Myanmar,AFC,€3.00m,3000000
+152,Turkmenistan,AFC,€2.95m,2950000
+153,Ethiopia,CAF,€2.90m,2900000
+154,Republic of the Congo,CAF,€2.68m,2680000
+155,Botswana,CAF,€2.68m,2680000
+156,Cambodia,AFC,€2.58m,2580000
+157,Cuba,CONCACAF,€2.50m,2500000
+158,Yemen,AFC,€2.20m,2200000
+159,Trinidad and Tobago,CONCACAF,€2.10m,2100000
+160,Namibia,CAF,€2.08m,2080000
+161,Chinese Taipei,AFC,€2.01m,2010000
+162,Malawi,CAF,€1.95m,1950000
+163,Gibraltar,UEFA,€1.84m,1840000
+164,São Tomé and Príncipe,CAF,€1.73m,1730000
+165,Grenada,CONCACAF,€1.68m,1680000
+166,Fiji,OFC,€1.66m,1660000
+167,South Sudan,CAF,€1.63m,1630000
+168,Guyana,CONCACAF,€1.55m,1550000
+169,Mozambique,CAF,€1.53m,1530000
+170,Nepal,AFC,€1.35m,1350000
+171,Laos,,€1.32m,1320000
+172,San Marino,UEFA,€1.25m,1250000
+173,Afghanistan,AFC,€1.08m,1080000
+174,Eswatini,CAF,€1.08m,1080000
+175,Seychelles,CAF,€1.03m,1030000
+176,Sri Lanka,AFC,€935k,935000
+177,Bhutan,AFC,€840k,840000
+178,Puerto Rico,CONCACAF,€825k,825000
+179,Brunei Darussalam,AFC,€800k,800000
+180,Mauritius,CAF,€800k,800000
+181,Timor-Leste,AFC,€785k,785000
+182,Somalia,CAF,€760k,760000
+183,Maldives,AFC,€675k,675000
+184,Antigua and Barbuda,CONCACAF,€650k,650000
+185,Liechtenstein,UEFA,€625k,625000
+186,Lesotho,CAF,€575k,575000
+187,Djibouti,CAF,€575k,575000
+188,Saint Kitts and Nevis,CONCACAF,€575k,575000
+189,Vanuatu,OFC,€535k,535000
+190,Mongolia,AFC,€510k,510000
+191,Solomon Islands,OFC,€500k,500000
+192,Saint Vincent and the Grenadines,CONCACAF,€475k,475000
+193,Sint Maarten,CONCACAF,€450k,450000
+194,Bonaire,CONCACAF,€400k,400000
+195,Macau,AFC,€385k,385000
+196,Bermuda,CONCACAF,€375k,375000
+197,Montserrat,CONCACAF,€375k,375000
+198,Belize,CONCACAF,€350k,350000
+199,Saint Lucia,CONCACAF,€275k,275000
+200,Guam,AFC,€240k,240000
+201,Samoa,OFC,€225k,225000
+202,Barbados,CONCACAF,€200k,200000
+203,Aruba,CONCACAF,€175k,175000
+204,United States Virgin Islands,CONCACAF,€125k,125000
+205,French Guiana,CONCACAF,€125k,125000
+206,Cook Islands,OFC,€110k,110000
+207,Tahiti,OFC,€60k,60000
+208,Turks and Caicos Islands,CONCACAF,€50k,50000
+209,Papua New Guinea,OFC,-,
+210,Bahamas,CONCACAF,-,
+211,Dominica,CONCACAF,-,
+212,Tonga,OFC,-,
+213,East Germany,previous teams,-,
+214,Czechoslovakia (-1993),previous teams,-,
+215,Soviet Union (-1991),previous teams,-,
+216,Yugoslavia,previous teams,-,
+217,American Samoa,OFC,-,
+218,Anguilla,CONCACAF,-,
+219,British Virgin Islands,CONCACAF,-,
+220,Cayman Islands,CONCACAF,-,
+221,Netherlands Antilles,previous teams,-,
+222,Greenland,Non-FIFA members,-,
+223,Kiribati,OFC,-,
+224,Micronesia,Non-FIFA members,-,
+225,Monaco,UEFA,-,
+226,Réunion,CAF,-,
+227,Zanzibar,CAF,-,
+228,Tuvalu,OFC,-,
+229,Christmas Island,previous teams,-,
+230,Serbia and Montenegro,previous teams,-,
+231,Nauru,Non-FIFA members,-,
+232,Palau,Non-FIFA members,-,
+233,Zaire,previous teams,-,
+234,Dutch East Indies,previous teams,-,
+235,Marshall Islands,Non-FIFA members,-,
+236,Northern Mariana Islands,AFC,-,
+237,Niue,OFC,-,
+238,Saar,previous teams,-,
+239,Saint-Martin,CONCACAF,-,
+240,Great Britain,previous teams,-,
+241,South Vietnam (-1976),AFC,-,
+242,Rhodesia,CAF,-,
+243,South Yemen,AFC,-,
+244,British India,previous teams,-,
+245,Northern Rhodesia,CAF,-,
+246,North Vietnam (-1976),AFC,-,
+247,Mayotte,,-,
+248,Rwanda U23,CAF,-,

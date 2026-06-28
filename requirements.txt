@@ -1,0 +1,11 @@
+# Core: feature building + TabPFN prediction
+tabpfn-client
+pandas
+numpy
+scipy
+scikit-learn
+
+# Scraping (optional; only needed to refresh the data/ snapshots)
+requests
+beautifulsoup4
+lxml
